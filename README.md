@@ -9,4 +9,4 @@
 
 ### JavaScript
 
-JavaScript 알고리즘 학습 자료는 [Python/Javascript](./Python/Javascript) 에 있다 (기초 문법 · 자료구조 · 알고리즘 · 문제 목록 · 학습 계획).
+JavaScript 알고리즘 학습 자료는 [Javascript](./Javascript) 에 있다 (기초 문법 · 자료구조 · 알고리즘 · 문제 목록 · 학습 계획).
